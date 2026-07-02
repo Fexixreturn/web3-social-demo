@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+eth-account
+web3
+httpx
+pytest
